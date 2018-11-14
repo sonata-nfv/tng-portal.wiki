@@ -6,3 +6,11 @@ This is the home page of the 5GTANGO Portal. The main function of this web appli
 
 - [Design documentation](https://github.com/sonata-nfv/tng-portal/wiki/Design-documentation)
 - [Usage documentation](https://github.com/sonata-nfv/tng-portal/wiki/Usage-documentation)
+
+---
+
+### Unified developer's portal
+
+Separate, independent version of the portal for developers providing a seamless, graphical workflow for creating descriptors and projects, packaging them, and uploading them.
+
+* [Workflow and mockups](UPD-workflow-mockups)
