@@ -36,3 +36,5 @@ Visualization of the envisioned graphical workflow with the new portal. Also inf
    * GET to `/v1/packages/status/<uuid>` gets the packaging status for the process with the specified UUID
      * TODO: Does this provide packaging output/error log?
 6. Upload?
+
+All mockups were sketched with draw.io: [Source file](https://github.com/StefanUPB/tng-portal/blob/udp/docs/mockups/mockups.xml)
