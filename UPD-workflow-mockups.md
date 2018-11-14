@@ -1,6 +1,9 @@
 # Mockups and workflow
 
-A separate, independent version of the portal for network service developers, providing a seamless, graphical workflow using the SDK tools.
+A separate, independent version of the portal for network service developers, providing a seamless, graphical workflow using the SDK tools. Affected issues:
+
+* https://github.com/sonata-nfv/tng-portal/issues/243
+* https://github.com/sonata-nfv/tng-sdk-project/issues/54
 
 Visualization of the envisioned graphical workflow with the new portal. Also info on corresponding REST calls to the SDK microservices.
 
