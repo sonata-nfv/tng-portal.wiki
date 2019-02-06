@@ -11,8 +11,9 @@ Visualization of the envisioned graphical workflow with the new portal. Also inf
    ![mockups-Descriptor generation](https://github.com/StefanUPB/tng-portal/blob/udp/docs/mockups/descriptor-generation.png)
    tng-project REST API: [Swagger doc](http://swagger.peuster.de/?url=https://raw.githubusercontent.com/sonata-nfv/tng-sdk-project/master/docs/rest_api.json#/) (TODO: Update with response format)
    * POST to `<sdk-env>:5098/api/v1/projects` with high-level info creates a new project with generated descriptors
+   * Clicking "Skip" is equivalent to setting num. VNFs to 0 and creates a an empty project without descriptors
+   * *Attention:* Currently, the REST API doesn't accept specific image names/types for the VNFs; so we can skip these fields in the GUI for now. Developers can then easily set them in the next view, where they manually edit the generated descriptors.
    * Returns the UUID of the project
-   * TODO: Option to generate an empty project without descriptors (additional boolean `empty`arg)
 2. Descriptor review and editing: View and edit generated descriptors (NSD, VNFDs for Tango and OSM). With yaml syntax highlighting (similar to [current descriptor generation GUI](http://sdk.5gtango.eu/)). Continue to project management.
    ![mockups-Descriptor review & edit](https://github.com/StefanUPB/tng-portal/blob/udp/docs/mockups/descriptor-review.png)
    * GET to `<sdk-env>:5098/api/v1/projects/<uuid>/files` with the returned UUID returns a list of files
