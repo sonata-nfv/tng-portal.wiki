@@ -9,7 +9,7 @@ Visualization of the envisioned graphical workflow with the new portal. Also inf
 
 1. Descriptor generation: Fill high-level information and click "generate"
    ![mockups-Descriptor generation](https://github.com/StefanUPB/tng-portal/blob/udp/docs/mockups/descriptor-generation.png)
-   tng-project REST API: [Swagger doc](http://swagger.peuster.de/?url=https://raw.githubusercontent.com/sonata-nfv/tng-sdk-project/master/docs/rest_api.json#/) (TODO: Update with response format)
+   tng-project REST API: [Swagger doc](http://swagger.peuster.de/?url=https://raw.githubusercontent.com/sonata-nfv/tng-sdk-project/master/docs/rest_api.json#/)
    * POST to `<sdk-env>:5098/api/v1/projects` with high-level info creates a new project with generated descriptors
    * Clicking "Skip" is equivalent to setting num. VNFs to 0 and creates a an empty project without descriptors
    * *Attention:* Currently, the REST API doesn't accept specific image names/types for the VNFs (see [#65](https://github.com/sonata-nfv/tng-sdk-project/issues/65)); so we can skip these fields in the GUI for now. Developers can then easily set them in the next view, where they manually edit the generated descriptors.
