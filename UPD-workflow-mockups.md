@@ -2,6 +2,10 @@
 
 A separate, independent version of the portal for network service developers, providing a seamless, graphical workflow using the SDK tools. Affected issues:
 
+* GitLab user story (for the bigger picture): https://git.cs.upb.de/5gtango/UserStories/issues/456
+
+Individual smaller GitHub issues:
+
 * https://github.com/sonata-nfv/tng-portal/issues/243
 * https://github.com/sonata-nfv/tng-sdk-project/issues/54
 
