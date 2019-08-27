@@ -2,17 +2,24 @@ This page contains the menu sections configuration used to select which sections
 
 # Menu sections displayed
 
-Depending on the deployed modules in the infraestructure, the menu shall display only those available. These are the sections that can be activated:
+Depending on the deployed modules in the infrastructure, the menu will display only those available. There is a configuration variable called `features_available` that defines the sections that will be shown in the deployed app.
+
+These are the sections that can be activated:
 
 ```
-"DASHBOARD",
-"USERS",
-"CONFIGURATION",
-"VALIDATION",
-"SERVICE PLATFORM",
-"SERVICE MANAGEMENT"
+  features_available:  [
+	"DASHBOARD",
+	"PLATFORMS",
+	"SETTINGS",
+	"VALIDATION",
+	"SERVICE PLATFORM",
+	"SERVICE MANAGEMENT",
+	"SDK"**
+  ]
 ```
 
-By default and for now, only `DASHBOARD, VALIDATION, SERVICE PLATFORM AND SERVICE MANAGEMENT` are activated. If any of the others shall be displayed, the developer would need to add it to an environment configuration variable described in the README of the project.
+When deploying locally, the file containing this variable is `/src/config.json`. Through removing or adding the names of the menu sections, the Portal will include them.
 
-To remove any of the ones activated by default, the developer would need to erase the desired item from the same configuration variable.
+When deploying in production, there are three predefined configuration files: `/src/config-sp.json`, `/src/config-vnv.json` and `/src/config-sdk.json`** for each of the existing environments. They automatically configure the Portal to display the sections of interest. The user just needs to declare an environmental variable called `$PLATFORM` with the value `sp`, `vnv` or `sdk`.
+
+****Note**: The SDK functionality is currently separated and only available in the `sdk` branch of the repository.
