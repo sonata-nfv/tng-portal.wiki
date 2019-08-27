@@ -6,4 +6,4 @@ The application is composed by a main module called app.module.ts which imports 
 
 The following image represents the router tree of the Portal.
 
-<p align="center"><img src="https://github.com/sonata-nfv/tng-portal/wiki/images/app-structure.png" /></p>
+<p align="center"><img src="https://github.com/sonata-nfv/tng-portal/wiki/images/router-tree.png" /></p>
