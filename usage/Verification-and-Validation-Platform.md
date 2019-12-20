@@ -23,7 +23,7 @@ The page includes a search field and a reload button so that the user can refres
 * the execution host 
 * the platform where to launch the service and its tests
 * the runtime policy, in case there is any previously defined to select
-* `confirm required` parameter to choose if the user wants to automatically execute the test plans or if he/she wants to confirm its execution later
+* the confirm required parameter to choose if the user wants to automatically execute the test plans or if he/she wants to confirm its execution later
 
 # Functions
 
@@ -38,7 +38,7 @@ This section of the Portal displays the list of all the test descriptors in the 
 The page includes a search field and a reload button so that the user can refresh the list whenever desired. Besides, both the list and the detailed page include a play button to create a new test plan that will be executed automatically, or not, depending on the user's choice when creating it:
 * the execution host 
 * the platform where to launch the service and its tests
-* `confirm required` parameter to choose if the user wants to automatically execute the test plans or if he/she wants to confirm its execution later
+* the confirm required parameter to choose if the user wants to automatically execute the test plans or if he/she wants to confirm its execution later
 
 # Analytic results
 This section of the Portal displays the list of all the analytic results made to the moment. Each item of the list can be removed or opened to check its relevant information. Among the information displayed, the user can find the graphs that represent the results of each analysis.
