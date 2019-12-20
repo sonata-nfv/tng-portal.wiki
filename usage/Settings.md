@@ -8,7 +8,7 @@ The page includes a search field and a reload button so that the user can refres
 
 # VIM
 
-This subsection of the Portal displays the list of all the VIMs. Every element of the list can be selected so that the user can check all their details.
+This subsection of the Portal displays the list of all the VIMs. Every element of the list can be selected so that the user can check all their details and even edit them.
 
 The page includes a search field and a reload button so that the user can refresh the list whenever desired. Besides, each element displayed includes a button to erase the template.
 
@@ -16,7 +16,7 @@ Furthermore, there is a create button on the top that allows the creation of a n
 
 # WIM
 
-This subsection of the Portal displays the list of all the WIMs. Every element of the list can be selected so that the user can check all their details.
+This subsection of the Portal displays the list of all the WIMs. Every element of the list can be selected so that the user can check all their details and even edit them.
 
 The page includes a search field and a reload button so that the user can refresh the list whenever desired. Besides, each element displayed includes a button to erase the template.
 
