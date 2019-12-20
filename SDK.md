@@ -1,2 +1,1 @@
-This page contains the instructions to use the Portal's SDK menu.
-
+This page contains the instructions to use the Portal's SDK, which was conceived for developers providing a seamless, graphical workflow for creating descriptors and projects, packaging them, and uploading them.
